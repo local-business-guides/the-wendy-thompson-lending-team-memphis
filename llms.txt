@@ -23,6 +23,9 @@
 - [Choosing a top rated mortgage broker in memphis](https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/top-rated-mortgage-broker-in-memphis/): Compare loan guidance from a top rated mortgage broker in memphis, with clear explanations for your goals. Call The Wendy Thompson Lending Team.
 - [Talk with an affordable mortgage broker in Memphis](https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/affordable-mortgage-broker/): An affordable mortgage broker can help you weigh financing choices against your goals in Memphis. Call The Wendy Thompson Lending Team to talk.
 
+## Newsroom
+- [Memphis Homebuyers Can Read and Hear New Mortgage Information From Local Team](https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/news/2026-12-13-memphis-homebuyers-can-read-and-hear-new-mortgage/): The Wendy Thompson Lending Team has published a new website article and podcast episode, with audio also available on SoundCloud. (2026-12-13)
+
 ## Pages
 - [Mortgage Broker in Memphis, Tennessee](https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/): Get clear mortgage guidance for home purchases and financing decisions in Memphis, with options explained in plain English. Call +1901-461-8858.
 - [About The Wendy Thompson Lending Team](https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/about/): About The Wendy Thompson Lending Team, Memphis.
@@ -30,3 +33,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/news/rss.xml)

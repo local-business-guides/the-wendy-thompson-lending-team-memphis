@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/sitemap.xml
+Sitemap: https://local-business-guides.github.io/the-wendy-thompson-lending-team-memphis/news-sitemap.xml
